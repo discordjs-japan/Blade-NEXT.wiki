@@ -1,2 +1,2 @@
 # BladeAPI
-BladeAPIを使えば色んな事が取得できます。
+BladeAPIを使えば色んな情報が取得できます。
