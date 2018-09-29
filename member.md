@@ -2,8 +2,8 @@
 サーバーに居るユーザーの情報を細かく表示します。
 データはJSONで返ってきます。
 
-使い方: `https://blade-next-zflbwahjyq.now.sh/api/guilds/:GuildID:/members/:UserID:`  
-例: `http://blade-next-zflbwahjyq.now.sh/api/guilds/391390986770710528/members/351992405831974915` 
+使い方: `https://blade-next.now.sh/api/guilds/:GuildID:/members/:UserID:`  
+例: `http://blade-next.now.sh/api/guilds/391390986770710528/members/351992405831974915` 
 
 返り
 ```json
