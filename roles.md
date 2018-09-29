@@ -2,8 +2,8 @@
 サーバーにある全ての役職IDを返します。
 データはJSONで返ってきます。
 
-使い方: `https://blade-next-zflbwahjyq.now.sh/api/guilds/:GuildID:/roles`  
-例: `http://blade-next-zflbwahjyq.now.sh/api/guilds/391390986770710528/roles`  
+使い方: `https://blade-next.now.sh/api/guilds/:GuildID:/roles`  
+例: `http://blade-next.now.sh/api/guilds/391390986770710528/roles`  
 
 返り
 ```json
