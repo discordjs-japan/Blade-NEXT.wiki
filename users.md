@@ -2,8 +2,8 @@
 ボットが参加しているサーバーのユーザーIDを全て返します。
 データはJSONで返ってきます。
 
-使い方: `https://blade-next-zflbwahjyq.now.sh/api/users`  
-例: `http://blade-next-zflbwahjyq.now.sh/api/users` 
+使い方: `https://blade-next.now.sh/api/users`  
+例: `http://blade-next.now.sh/api/users` 
 
 返り
 ```json
